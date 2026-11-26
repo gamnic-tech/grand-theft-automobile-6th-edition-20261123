@@ -15,5 +15,7 @@ ChatGPT helped turn the idea into a playable browser game. HTML keeps it easy to
 2. Choose **Download ZIP** and extract the downloaded folder.
 3. Open the game’s main `.html` file in your browser.
 4. Play. If you decide to experiment with the code, save a copy of the original first so you can always go back to it.
-5. 
+
+CHECK OUT THE VIDEO WHERE I TEST IT! https://www.youtube.com/watch?v=A7oSoTCjd7E&t=60s https://www.tiktok.com/@gamnictech/video/7711175353477139725?is_from_webapp=1&sender_device=pc&web_id=7572728347882931726
+
 *This is an unofficial fan project inspired by Grand Theft Auto VI. It has no affiliation with Rockstar Games or Take-Two Interactive.*
